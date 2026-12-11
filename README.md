@@ -1,5 +1,7 @@
 # Leetcode DSA - Python & JavaScript
 
+> **Status:** just started (March 2026). The `leetcode/` folder currently holds only hello-world placeholders; real solutions will be added over time.
+
 A comprehensive collection of LeetCode problem solutions implemented in **Python** and **JavaScript**, focusing on Data Structures and Algorithms (DSA).
 
 ## 📋 Overview
